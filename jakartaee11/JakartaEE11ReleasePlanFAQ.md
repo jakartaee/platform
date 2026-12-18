@@ -6,12 +6,12 @@ This FAQ should be used to complement the [Jakarta EE 11 Release Plan](https://e
 ### FAQ Table of Contents
 
 **Java SE 21**
-- [Why require Java SE 21 for TCK execution?](why-require-java-se-21-for-tck-execution)
+- [Why require Java SE 21 for TCK execution?](#why-require-java-se-21-for-tck-execution)
 
 **Feature Removal**
 
 **Standalone TCKs**
-- [Why are the standalone TCKs not a requirement for Jakarta EE 11?](why-are-the-standalone-tcks-not-a-requirement-for-jakarta-ee-11)
+- [Why are the standalone TCKs not a requirement for Jakarta EE 11?](#why-are-the-standalone-tcks-not-a-requirement-for-jakarta-ee-11)
 
 **Deliverables in Jakarta EE 11**
 

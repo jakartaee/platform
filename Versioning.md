@@ -17,7 +17,7 @@ following these rules:
 ### Specification document
 
 Updates to a specification document that do not change the meaning of
-the specification are called "errata". (See [JCP Processes](JCP Processes)
+the specification are called "errata". (See [JCP Processes](JCPProcesses)
 for details.) An errata update to a specification document is indicated
 by including a "Rev level" after the specification version number.  For
 example, if an initial specification numbered "1.0" is updated by an
