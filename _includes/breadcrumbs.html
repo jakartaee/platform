@@ -1,0 +1,12 @@
+{% if page.parent and page.url != page.parent.url %}
+{% include page-title.html %}
+<section class="jee-breadcrumbs hidden-print" id="breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb">
+      <li><a href="{{ '/' | relative_url }}">{{ site.title }}</a></li>
+      <li><a href="{{ page.parent.url | relative_url }}">{{ page.parent.title }}</a></li>
+      <li class="active">{{ jee_title | strip_html }}</li>
+    </ol>
+  </div>
+</section>
+{% endif %}

@@ -1,0 +1,23 @@
+{% assign jee_next = site.data.releases | where: "status", "in-progress" | first %}
+{% assign jee_section = '' %}
+{% if page.url == '/' or page.url == '/index.html' %}{% assign jee_section = 'home' %}
+{% elsif jee_next and page.url contains jee_next.page %}{% assign jee_section = 'next' %}
+{% elsif page.url contains '/releases/' or page.url contains '/jakartaee' %}{% assign jee_section = 'releases' %}
+{% elsif page.url contains '/minutes/' %}{% assign jee_section = 'minutes' %}
+{% elsif page.url contains '/Specifications' %}{% assign jee_section = 'specifications' %}
+{% elsif page.parent.url == '/guidelines/' or page.url contains '/guidelines/' %}{% assign jee_section = 'guidelines' %}
+{% endif %}
+<nav class="jee-nav hidden-print" aria-label="{{ site.title }}">
+  <div class="container">
+    <a class="jee-nav-brand" href="{{ '/' | relative_url }}"><i class="fa fa-cubes"></i> Platform</a>
+    <ul class="jee-nav-links">
+      <li{% if jee_section == 'home' %} class="active"{% endif %}><a href="{{ '/' | relative_url }}">Overview</a></li>
+      {% if jee_next %}<li{% if jee_section == 'next' %} class="active"{% endif %}><a href="{{ jee_next.page | relative_url }}">Jakarta EE {{ jee_next.version }} <span class="jee-tag jee-tag-progress">In progress</span></a></li>{% endif %}
+      <li{% if jee_section == 'releases' %} class="active"{% endif %}><a href="{{ '/releases/' | relative_url }}">Releases</a></li>
+      <li{% if jee_section == 'minutes' %} class="active"{% endif %}><a href="{{ '/minutes/minutes.html' | relative_url }}">Meeting minutes</a></li>
+      <li{% if jee_section == 'specifications' %} class="active"{% endif %}><a href="{{ '/Specifications.html' | relative_url }}">Specifications</a></li>
+      <li{% if jee_section == 'guidelines' %} class="active"{% endif %}><a href="{{ '/guidelines/' | relative_url }}">Guidelines</a></li>
+      <li class="jee-nav-external"><a href="{{ site.links.source }}"><i class="fa fa-github"></i> GitHub</a></li>
+    </ul>
+  </div>
+</nav>

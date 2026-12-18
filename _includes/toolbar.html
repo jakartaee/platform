@@ -1,0 +1,40 @@
+{% comment %}
+  Copy of _includes/toolbar.html from the Jakarta EE Jekyll theme (jakartaee/jekyll-theme-jakarta-ee, master at
+  d673c20), EPL-2.0, with the search menu explicitly closed: no "open" class on the dropdown and aria-expanded set
+  to false, so the search field never covers the banner when a page loads. This is the same fix the Eclipse Krazo
+  site needed for the Eclipse Foundation theme (eclipsefdn/jekyll-theme-eclipsefdn#6).
+{% endcomment %}
+<ul class="list-inline">
+  <li><a href="https://accounts.eclipse.org/user/edit" data-tab-destination="tab-profile">Edit my account</a></li>
+  <li><a class="toolbar-link toolbar-manage-cookies dropdown-toggle">Manage Cookies</a></li>
+  <li class="language-selector dropdown">
+    <a href="#" data-toggle="dropdown" class="dropdown-toggle" aria-expanded="false">
+      <span> English</span>
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li><a href="https://jakarta.ee/">English</a></li>
+      <li><a href="https://jakarta.ee/zh/">简体中文</a></li>
+    </ul>
+  </li>
+  <li class="dropdown eclipse-more hidden-xs">
+    <a data-toggle="dropdown" class="dropdown-toggle" role="button" aria-label="Open the search menu" aria-expanded="false"><i class="fa fa-search"></i> <b class="caret"></b></a>
+    <ul class="dropdown-menu">
+      <li>
+        <div class="yamm-content">
+          <div class="row">
+            <div class="col-sm-24">
+              <p><strong>Search</strong></p>
+              <form action="https://www.eclipse.org/home/search" method="get">
+                <div class="form-group">
+                  <input class="form-control margin-bottom-10" type="text" name="q" placeholder="Search" aria-label="Search">
+                  <input class="btn btn-primary" type="submit" value="Submit">
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </li>
+</ul>

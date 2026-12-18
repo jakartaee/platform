@@ -1,0 +1,75 @@
+<!--
+  Based on the header of the Jakarta EE Jekyll theme (https://github.com/jakartaee/jekyll-theme-jakarta-ee), EPL-2.0.
+  Adds the home page hero and a slim band on the other pages.
+-->
+<a class="sr-only" href="#content">Skip to main content</a>
+<div class="clearfix toolbar-container-wrapper">
+  <div class="container">
+    <div class="text-right toolbar-row row hidden-print">
+      <div class="col-md-24 row-toolbar-col">
+        {% include toolbar.html %}
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="row" id="header-row">
+    <div class="col-sm-5" id="header-left">
+      <div class="wrapper-logo-default">
+        <a title="Jakarta® EE: The New Home of Cloud Native Java" href="https://jakarta.ee/">
+          <img width="200" class="logo-eclipse-default img-responsive hidden-xs" src="https://jakarta.ee/images/jakarta/jakarta-ee-logo-color.svg" alt="Jakarta® EE: The New Home of Cloud Native Java">
+        </a>
+      </div>
+    </div>
+    <div class="col-sm-19 margin-top-20" id="main-menu-wrapper">
+      <div class="float-right hidden-xs" id="btn-call-for-action">
+        <a href="https://jakarta.ee/compatibility/download/" class="btn btn-warning btn-call-for-action">Download</a>
+      </div>
+      <div class="navbar float-sm-right yamm" id="main-menu">
+        <div class="navbar-collapse collapse reset float-right" id="navbar-main-menu">
+          <ul class="nav navbar-nav">
+            {% include nav.html %}
+          </ul>
+        </div>
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-main-menu">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <div class="wrapper-logo-mobile">
+            <a class="navbar-brand visible-xs" title="Jakarta EE: The New Home of Cloud Native Java" href="https://jakarta.ee/">
+              <img width="140" class="logo-eclipse-default-mobile img-responsive" src="https://jakarta.ee/images/jakarta/jakarta-ee-logo-color.svg" alt="Jakarta EE: The New Home of Cloud Native Java" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="header-wrapper header-default-bg-img" id="header-wrapper">
+  {% if page.hero %}
+  {% assign jee_latest = site.data.releases | where: "status", "released" | first %}
+  {% assign jee_next = site.data.releases | where: "status", "in-progress" | first %}
+  <div class="jumbotron featured-jumbotron margin-bottom-0 jee-hero">
+    <div class="container">
+      <h1>{{ site.title }}</h1>
+      <p class="jee-hero-tagline">{{ site.description }}</p>
+      <p class="jee-hero-actions">
+        {% if jee_next %}<a class="btn jee-btn-orange" href="{{ jee_next.page | relative_url }}">Follow Jakarta EE {{ jee_next.version }}</a>{% endif %}
+        <a class="btn jee-btn-ghost" href="{{ jee_latest.spec }}">Jakarta EE {{ jee_latest.version }} specification</a>
+        <a class="btn jee-btn-ghost" href="{{ '/minutes/minutes.html' | relative_url }}">Meeting minutes</a>
+      </p>
+    </div>
+  </div>
+  {% else %}
+  <div class="jumbotron featured-jumbotron margin-bottom-0 jee-band">
+    <div class="container">
+      <p class="jee-band-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="jee-band-tagline">{{ site.description }}</p>
+    </div>
+  </div>
+  {% endif %}
+</header>

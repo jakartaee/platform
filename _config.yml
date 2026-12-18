@@ -1,20 +1,110 @@
 remote_theme: jakartaee/jekyll-theme-jakarta-ee
 
-title: [Jakarta EE Platform Project]
-description: [Home for the Jakarta EE Platform Team]
+title: Jakarta EE Platform
+description: The umbrella specification that defines how the Jakarta EE specifications fit together.
 
-# sidebar links url
 links:
-  download: https://jakarta.ee/specifications/platform
-  source: https://github.com/eclipse-ee4j/jakartaee-platform
+  source: https://github.com/jakartaee/platform
+  issues: https://github.com/jakartaee/platform/issues
+  mailinglist: https://accounts.eclipse.org/mailing-list/jakartaee-platform-dev
+  project: https://projects.eclipse.org/projects/ee4j.jakartaee-platform
+  specifications: https://jakarta.ee/specifications/
+  download: https://jakarta.ee/specifications/platform/
+  apidocs: https://jakarta.ee/specifications/platform/11/apidocs/
   license: LICENSE
-  issues_url: site.github.issues_url # project's issue tracker
-  mailinglist: http://accounts.eclipse.org/mailing-list/jakartaee-platform-dev
-  javadocs: https://jakarta.ee/specifications/platform/9/apidocs
-  minutes: minutes/minutes.html
-  #docs:
-  #faq:
+  contributing: CONTRIBUTING.adoc
 
 include:
   - LICENSE
   - CONTRIBUTING.adoc
+
+exclude:
+  - README.md
+  - .vscode
+
+# Breadcrumbs: each page below a section names its parent.
+defaults:
+  - scope:
+      path: "jakartaee8"
+    values:
+      parent:
+        title: Releases
+        url: /releases/
+  - scope:
+      path: "jakartaee9"
+    values:
+      parent:
+        title: Releases
+        url: /releases/
+  - scope:
+      path: "jakartaee10"
+    values:
+      parent:
+        title: Releases
+        url: /releases/
+  - scope:
+      path: "jakartaee11"
+    values:
+      parent:
+        title: Releases
+        url: /releases/
+  - scope:
+      path: "jakartaee12"
+    values:
+      parent:
+        title: Releases
+        url: /releases/
+  - scope:
+      path: "minutes"
+    values:
+      parent:
+        title: Meeting minutes
+        url: /minutes/minutes.html
+  - scope:
+      path: "CompatibilityRequirements.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "Versioning.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "AnnotationRules.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "publish-xml-schemas.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "JCPProcesses.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "Documents.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "JEE.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/
+  - scope:
+      path: "Future.md"
+    values:
+      parent:
+        title: Guidelines
+        url: /guidelines/

@@ -1,0 +1,50 @@
+# Jakarta EE releases, newest first. The home page and the releases page are built from this list.
+# status: in-progress or released. approved: the date the Jakarta EE Specification Committee approved the release.
+- version: "12"
+  status: in-progress
+  summary: Under development. Java SE 21 becomes the minimum runtime for compatible implementations.
+  page: /jakartaee12/
+  plan: /jakartaee12/JakartaEE12ReleasePlan
+  faq: /jakartaee12/JakartaEE12ReleasePlanFAQ
+  spec: https://jakarta.ee/specifications/platform/12/
+
+- version: "11"
+  status: released
+  approved: 2025-06-17
+  page: /jakartaee11/
+  plan: /jakartaee11/JakartaEE11ReleasePlan
+  faq: /jakartaee11/JakartaEE11ReleasePlanFAQ
+  spec: https://jakarta.ee/specifications/platform/11/
+  apidocs: https://jakarta.ee/specifications/platform/11/apidocs/
+
+- version: "10"
+  status: released
+  approved: 2022-09-22
+  page: /jakartaee10/JakartaEE10
+  plan: /jakartaee10/JakartaEE10ReleasePlan
+  faq: /jakartaee10/JakartaEE10ReleasePlanFAQ
+  core_plan: /jakartaee10/JakartaEE10CoreProfileRelasePlan
+  spec: https://jakarta.ee/specifications/platform/10/
+  apidocs: https://jakarta.ee/specifications/platform/10/apidocs/
+
+- version: "9.1"
+  status: released
+  approved: 2021-05-17
+  page: /jakartaee9/JakartaEE9.1
+  plan: /jakartaee9/JakartaEE9.1ReleasePlan
+  faq: /jakartaee9/JakartaEE9.1ReleasePlanFAQ
+  spec: https://jakarta.ee/specifications/platform/9.1/
+
+- version: "9"
+  status: released
+  approved: 2020-11-20
+  page: /jakartaee9/JakartaEE9
+  plan: /jakartaee9/JakartaEE9ReleasePlan
+  faq: /jakartaee9/JakartaEE9ReleasePlanFAQ
+  spec: https://jakarta.ee/specifications/platform/9/
+
+- version: "8"
+  status: released
+  approved: 2019-09-10
+  spec: https://jakarta.ee/specifications/platform/8/
+  retrospective: /jakartaee8/Summary_of_Community_Retrospective_on_Jakarta_EE_8_Release.pdf

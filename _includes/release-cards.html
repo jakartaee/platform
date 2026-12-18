@@ -1,0 +1,23 @@
+{% assign jee_latest = site.data.releases | where: "status", "released" | first %}
+{% assign jee_next = site.data.releases | where: "status", "in-progress" | first %}
+<div class="jee-cards">
+  <div class="jee-card jee-card-release">
+    <span class="jee-tag jee-tag-latest"><i class="fa fa-check-circle"></i> Latest release</span>
+    <h2>Jakarta EE {{ jee_latest.version }}</h2>
+    <p>Approved by the <a href="https://jakarta.ee/committees/specification/">Jakarta EE Specification Committee</a>
+      on {{ jee_latest.approved | date: "%B %-d, %Y" }}.</p>
+    <a class="btn btn-primary" href="{{ jee_latest.spec }}"><i class="fa fa-file-text-o"></i> Specification</a>
+    {% if jee_latest.apidocs %}<a class="btn btn-default" href="{{ jee_latest.apidocs }}"><i class="fa fa-code"></i> API docs</a>{% endif %}
+    <a class="btn btn-default" href="{{ jee_latest.plan | relative_url }}"><i class="fa fa-map-o"></i> Release plan</a>
+  </div>
+  {% if jee_next %}
+  <div class="jee-card jee-card-next">
+    <span class="jee-tag jee-tag-next"><i class="fa fa-wrench"></i> In progress</span>
+    <h2>Jakarta EE {{ jee_next.version }}</h2>
+    <p>{{ jee_next.summary }}</p>
+    <a class="btn jee-btn-orange" href="{{ jee_next.page | relative_url }}"><i class="fa fa-flag-checkered"></i> Status and schedule</a>
+    <a class="btn jee-btn-ghost" href="{{ jee_next.plan | relative_url }}"><i class="fa fa-map-o"></i> Release plan</a>
+    <a class="btn jee-btn-ghost" href="{{ jee_next.faq | relative_url }}"><i class="fa fa-question-circle"></i> FAQ</a>
+  </div>
+  {% endif %}
+</div>
