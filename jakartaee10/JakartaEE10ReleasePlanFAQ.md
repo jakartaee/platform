@@ -9,16 +9,16 @@ This FAQ should be used to complement the [Jakarta EE 10 Release Plan](https://e
 - [Why is Core Profile not part of this Release Plan?](#why-is-core-profile-not-part-of-this-release-plan)
 
 ** Java SE 11 **
-- [Why require Java SE 17 for TCK execution?](why-require-java-se-17-for-tck-execution)
+- [Why require Java SE 17 for TCK execution?](#why-require-java-se-17-for-tck-execution)
 
 ** Feature Removal **
-- [Why remove these two EJB features?](why-remove-these-two-ejb-features)
+- [Why remove these two EJB features?](#why-remove-these-two-ejb-features)
 
 ** Standalone TCKs **
-- [Why are the standalone TCKs not a requirement for Jakarta EE 10?](why-are-the-standalone-tcks-not-a-requirement-for-jakarta-ee-10)
+- [Why are the standalone TCKs not a requirement for Jakarta EE 10?](#why-are-the-standalone-tcks-not-a-requirement-for-jakarta-ee-10)
 
 ** Deliverables in Jakarta EE 10 **
-- [What happened to the Jakarta Web Services Metadata Specification?](what-happened-to-the-jakarta-web-services-metadata-specification)
+- [What happened to the Jakarta Web Services Metadata Specification?](#what-happened-to-the-jakarta-web-services-metadata-specification)
 
 ** JPMS **
 - [Should the TCK enforce modularization?](#should-the-tck-enforce-modularization)

@@ -26,9 +26,9 @@ Individual component Specification release plans have been developed by the resp
 Overall schedule dates are ***tentative*** and ***subject to change***.  
     
 - Final Jakarta EE 10 release - **2Q2022** completion target
- - [Jakarta EE 10 Platform API](tbd)
- - [Jakarta EE 10 Web Profile API](tbd)
- - [Jakarta EE 10 Core Profile API](tbd)
+ - [Jakarta EE 10 Platform API](https://jakarta.ee/specifications/platform/10/apidocs/)
+ - [Jakarta EE 10 Web Profile API](https://jakarta.ee/specifications/webprofile/10/apidocs/)
+ - [Jakarta EE 10 Core Profile API](https://jakarta.ee/specifications/coreprofile/10/apidocs/)
     
 ### Jakarta EE 10 Project board
 
