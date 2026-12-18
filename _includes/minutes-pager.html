@@ -1,0 +1,30 @@
+{% comment %}
+  On the minutes of a call, links to the previous and the next call, found from the file names
+  (minutes/YYYY/YYYY-MM-DD.md). It only looks in the call's own year and the years next to it, which keeps the
+  site build fast.
+{% endcomment %}
+{% if page.path contains 'minutes/20' %}
+{% assign jee_year = page.dir | remove: '/minutes/' | remove: '/' | plus: 0 %}
+{% assign jee_calls = site.pages | where: "dir", page.dir | sort: "name" %}
+{% assign jee_prev = nil %}
+{% assign jee_next_call = nil %}
+{% for p in jee_calls %}
+  {% if p.name == page.name %}
+    {% unless forloop.first %}{% assign jee_i = forloop.index0 | minus: 1 %}{% assign jee_prev = jee_calls[jee_i] %}{% endunless %}
+    {% unless forloop.last %}{% assign jee_i = forloop.index0 | plus: 1 %}{% assign jee_next_call = jee_calls[jee_i] %}{% endunless %}
+  {% endif %}
+{% endfor %}
+{% unless jee_prev %}
+  {% assign jee_dir = jee_year | minus: 1 | prepend: '/minutes/' | append: '/' %}
+  {% assign jee_prev = site.pages | where: "dir", jee_dir | sort: "name" | last %}
+{% endunless %}
+{% unless jee_next_call %}
+  {% assign jee_dir = jee_year | plus: 1 | prepend: '/minutes/' | append: '/' %}
+  {% assign jee_next_call = site.pages | where: "dir", jee_dir | sort: "name" | first %}
+{% endunless %}
+<nav class="jee-pager hidden-print" aria-label="Other platform calls">
+  {% if jee_prev %}<a class="jee-pager-prev" href="{{ jee_prev.url | relative_url }}"><span>Previous call</span>{{ jee_prev.name | remove: '.md' }}</a>{% else %}<span></span>{% endif %}
+  <a class="jee-pager-all" href="{{ '/minutes/minutes.html' | relative_url }}">All minutes</a>
+  {% if jee_next_call %}<a class="jee-pager-next" href="{{ jee_next_call.url | relative_url }}"><span>Next call</span>{{ jee_next_call.name | remove: '.md' }}</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endif %}

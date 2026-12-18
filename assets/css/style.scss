@@ -1,0 +1,685 @@
+---
+---
+
+// The theme's own styles: https://github.com/jakartaee/jekyll-theme-jakarta-ee
+@import 'jekyll-theme-jakarta-ee';
+
+// Jakarta EE colours, from https://jakarta.ee/css/styles.css
+$jee-navy: #1b208b;
+$jee-navy-dark: #131660;
+$jee-orange: #f98200;
+$jee-orange-dark: #d96f00;
+$jee-gold: #fdb940;
+$jee-green: #2c6b2f;
+$jee-border: #e2e2e8;
+$jee-muted: #5f6068;
+$jee-tint: #f1f3f7;
+
+// Header: a hero on the home page, a slim band elsewhere
+
+.featured-jumbotron.jee-hero {
+  padding: 60px 0 50px;
+  background-color: rgba($jee-navy-dark, .55);
+  text-align: left;
+
+  h1 {
+    margin-bottom: 18px;
+    font-size: 44px;
+    font-weight: 700;
+
+    &:after {
+      margin: 15px 0 0;
+      border-bottom-color: $jee-orange;
+    }
+  }
+
+  @media (max-width: 767px) {
+    padding: 36px 0 30px;
+
+    h1 {
+      font-size: 32px;
+    }
+  }
+
+  .jee-hero-tagline {
+    max-width: 720px;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  .jee-hero-actions {
+    margin-top: 30px;
+
+    .btn {
+      min-width: 0;
+      margin: 0 8px 10px 0;
+      padding: 12px 22px;
+      font-size: 16px;
+    }
+  }
+}
+
+.featured-jumbotron.jee-band {
+  padding: 26px 0 22px;
+  background-color: rgba($jee-navy-dark, .7);
+  text-align: left;
+
+  .jee-band-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+
+    a {
+      color: #fff;
+    }
+  }
+
+  .jee-band-tagline {
+    margin: 4px 0 0;
+    color: rgba(255, 255, 255, .85);
+    font-size: 16px;
+  }
+}
+
+.jee-btn-orange {
+  background: $jee-orange;
+  border-color: $jee-orange;
+  color: #fff;
+
+  &:hover,
+  &:focus {
+    background: $jee-orange-dark;
+    border-color: $jee-orange-dark;
+    color: #fff;
+  }
+}
+
+.jee-btn-ghost {
+  background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .6);
+  color: #fff;
+
+  &:hover,
+  &:focus {
+    background: rgba(255, 255, 255, .25);
+    color: #fff;
+  }
+}
+
+// Project navigation bar
+
+.jee-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid $jee-border;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+
+  .container {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+.jee-nav-brand {
+  margin-right: 20px;
+  color: $jee-navy;
+  font-size: 18px;
+  font-weight: 700;
+
+  &:hover,
+  &:focus {
+    color: $jee-orange-dark;
+    text-decoration: none;
+  }
+
+  .fa {
+    color: $jee-orange;
+  }
+}
+
+.jee-nav-links {
+  display: flex;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li a {
+    display: block;
+    padding: 16px 13px 13px;
+    border-bottom: 3px solid transparent;
+    color: #333;
+    font-weight: 600;
+
+    &:hover,
+    &:focus {
+      border-bottom-color: rgba($jee-orange, .5);
+      color: #000;
+      text-decoration: none;
+    }
+  }
+
+  li.active a {
+    border-bottom-color: $jee-orange;
+    color: $jee-navy;
+  }
+
+  .jee-nav-external {
+    margin-left: auto;
+  }
+
+  .jee-tag {
+    margin-left: 2px;
+    font-size: 10px;
+    vertical-align: 2px;
+  }
+}
+
+// Breadcrumbs on pages below a section
+
+.jee-breadcrumbs {
+  background: #f5f5f5;
+  border-bottom: 1px solid #ebebeb;
+
+  .breadcrumb {
+    margin: 0;
+    padding: 10px 0;
+    background: none;
+    font-size: 13px;
+  }
+}
+
+// Page content
+
+.jee-content {
+  padding-top: 30px;
+  padding-bottom: 40px;
+
+  // Long text reads better in a narrower column, except on the home page
+  > h1, > h2, > h3, > h4, > p, > ul, > ol, > blockquote, > table, > .highlighter-rouge {
+    max-width: 960px;
+  }
+
+  h1 {
+    margin-top: 10px;
+    color: $jee-navy;
+    font-weight: 600;
+  }
+
+  h2 {
+    margin-top: 32px;
+    color: $jee-navy-dark;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-weight: 600;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  table {
+    margin: 16px 0 24px;
+    border-collapse: collapse;
+
+    th {
+      background: $jee-tint;
+    }
+
+    th, td {
+      padding: 6px 10px;
+      border: 1px solid $jee-border;
+      vertical-align: top;
+    }
+  }
+
+  blockquote {
+    border-left-color: $jee-orange;
+    background: #fff7ec;
+    font-size: inherit;
+  }
+
+  pre,
+  pre code {
+    overflow-x: auto;
+    white-space: pre;
+    word-break: normal;
+    word-wrap: normal;
+  }
+}
+
+.highlighter-rouge pre.highlight,
+.jee-content pre {
+  border: 1px solid $jee-border;
+  border-radius: 6px;
+  background: #f8f8fa;
+}
+
+@media (max-width: 767px) {
+  .jee-content table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+// Anchors land below the sticky navigation bar
+h1[id], h2[id], h3[id], h4[id], a[name], .jee-release {
+  scroll-margin-top: 70px;
+}
+
+// Tags
+
+.jee-tag {
+  display: inline-block;
+  padding: .25em .7em;
+  border-radius: 2em;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.jee-tag-latest, .jee-tag-released { background: #e3f1e4; color: $jee-green; }
+.jee-tag-next { background: rgba(255, 255, 255, .16); color: #fff; }
+.jee-tag-progress { background: $jee-orange; color: #fff; }
+.jee-tag-draft { background: #fff1db; color: #8a4b00; }
+
+// Release cards on the home page
+
+.jee-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 10px 0 30px;
+}
+
+.jee-card {
+  flex: 1 1 320px;
+  padding: 22px 24px;
+  border-radius: 8px;
+
+  h2 {
+    margin: 10px 0 6px;
+    font-size: 28px;
+  }
+
+  p {
+    margin-bottom: 14px;
+  }
+
+  .btn {
+    margin: 0 6px 6px 0;
+  }
+}
+
+.jee-card-release {
+  border: 1px solid #dcdcdc;
+  border-top: 4px solid #3c8d40;
+  background: #fff;
+
+  h2 {
+    color: $jee-navy;
+  }
+}
+
+.jee-card-next {
+  background: linear-gradient(135deg, $jee-navy-dark 0%, $jee-navy 60%, #3b3fb0 100%);
+  color: #eef0fb;
+
+  h2 {
+    color: #fff;
+  }
+}
+
+// Home page sections
+
+.jee-section {
+  margin: 40px 0;
+
+  > h2 {
+    margin-bottom: 6px;
+  }
+
+  > .jee-lead {
+    margin-bottom: 20px;
+    color: $jee-muted;
+    font-size: 16px;
+  }
+}
+
+.jee-split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+
+  > div {
+    flex: 1 1 380px;
+    min-width: 0;
+  }
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.jee-panel {
+  margin-bottom: 18px;
+  padding: 18px 22px;
+  border-radius: 8px;
+  background: $jee-tint;
+
+  h3 {
+    margin-top: 0;
+    color: $jee-navy;
+    font-size: 18px;
+
+    .fa {
+      color: $jee-orange;
+    }
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.jee-minutes-latest {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    padding: 5px 0;
+    border-bottom: 1px solid $jee-border;
+  }
+}
+
+.jee-checks {
+  margin-left: 2em;
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  .fa-li {
+    top: .25em;
+    color: $jee-green;
+  }
+}
+
+// Tiles
+
+.jee-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.jee-tiles-2 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.jee-tile {
+  display: block;
+  padding: 20px;
+  border: 1px solid $jee-border;
+  border-radius: 8px;
+  background: #fff;
+  color: #333;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+
+  h3 {
+    margin: 8px 0 6px;
+    color: $jee-navy;
+    font-size: 18px;
+  }
+
+  p {
+    margin: 0;
+    color: $jee-muted;
+  }
+
+  > .fa {
+    color: $jee-orange;
+    font-size: 26px;
+  }
+}
+
+a.jee-tile:hover,
+a.jee-tile:focus {
+  border-color: $jee-orange;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+  color: #333;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.jee-tile-next {
+  border-top: 4px solid $jee-orange;
+}
+
+.jee-tile-muted {
+  background: #fafafa;
+
+  > .fa {
+    color: $jee-muted;
+  }
+}
+
+// Releases page
+
+.jee-release {
+  max-width: 960px;
+  margin: 18px 0;
+  padding: 18px 22px;
+  border: 1px solid $jee-border;
+  border-left: 4px solid #3c8d40;
+  border-radius: 6px;
+
+  p {
+    margin: 8px 0 0;
+  }
+}
+
+.jee-release-next {
+  border-left-color: $jee-orange;
+  background: #fffaf3;
+}
+
+.jee-release-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+
+  h2 {
+    margin: 0;
+    font-size: 24px;
+  }
+}
+
+.jee-release-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+
+  .fa {
+    color: $jee-orange;
+  }
+}
+
+// Meeting minutes
+
+.jee-year-nav {
+  position: sticky;
+  top: 54px;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 20px 0;
+  padding: 10px 0;
+  background: #fff;
+
+  a {
+    padding: 4px 14px;
+    border: 1px solid $jee-border;
+    border-radius: 2em;
+    color: $jee-navy;
+    font-weight: 600;
+
+    &:hover,
+    &:focus {
+      border-color: $jee-orange;
+      text-decoration: none;
+    }
+  }
+}
+
+.jee-year {
+  scroll-margin-top: 120px;
+
+  h2 {
+    scroll-margin-top: 120px;
+
+    small {
+      margin-left: 6px;
+      color: $jee-muted;
+      font-size: 14px;
+      font-weight: 400;
+    }
+  }
+}
+
+.jee-calls {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 8px;
+  max-width: 960px;
+  margin: 10px 0 20px;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: block;
+    padding: 8px 6px;
+    border: 1px solid $jee-border;
+    border-radius: 6px;
+    background: #fff;
+    color: $jee-navy;
+    line-height: 1.2;
+    text-align: center;
+
+    &:hover,
+    &:focus {
+      border-color: $jee-orange;
+      background: #fff7ec;
+      text-decoration: none;
+    }
+  }
+
+  .jee-call-month {
+    display: block;
+    color: $jee-muted;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+  .jee-call-day {
+    font-size: 20px;
+    font-weight: 600;
+  }
+}
+
+.jee-pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  max-width: 960px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid $jee-border;
+
+  a span {
+    display: block;
+    color: $jee-muted;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+  .jee-pager-next {
+    text-align: right;
+  }
+
+  .jee-pager-all {
+    align-self: center;
+  }
+}
+
+// Community band above the footer
+
+.jee-community {
+  padding: 36px 0 20px;
+  background: $jee-navy-dark;
+  color: rgba(255, 255, 255, .8);
+
+  h2,
+  h3 {
+    margin-top: 0;
+    color: #fff;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+  }
+
+  a {
+    color: #fff;
+  }
+
+  a:hover,
+  a:focus {
+    color: $jee-gold;
+  }
+
+  ul {
+    padding-left: 0;
+    list-style: none;
+
+    li {
+      margin-bottom: 6px;
+    }
+  }
+}
+
+.jee-community-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+
+  @media (max-width: 767px) {
+    grid-template-columns: 1fr;
+  }
+}

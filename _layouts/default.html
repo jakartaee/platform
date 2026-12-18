@@ -1,0 +1,34 @@
+<!--
+  Based on the default layout of the Jakarta EE Jekyll theme
+  (https://github.com/jakartaee/jekyll-theme-jakarta-ee), EPL-2.0.
+  Replaces the sidebar with the project navigation bar.
+-->
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: site.description }}">
+    <link href="{{ '/assets/images/jakarta/favicon.ico?v=' | append: site.github.build_revision | relative_url }}" rel='icon' type='image/x-icon'/>
+    <link rel="stylesheet" href="https://jakarta.ee/css/styles.css">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" type="text/css"/>
+    {% include page-title.html %}
+    <title>{% if jee_title != site.title %}{{ jee_title | strip_html }} · {% endif %}{{ site.title }}</title>
+    {% include google_tag_manager.html %}
+  </head>
+  <body>
+    {% include header.html %}
+    {% include project-nav.html %}
+    {% include breadcrumbs.html %}
+    <main id="content">
+      <div class="container jee-content{% if page.wide %} jee-content-wide{% endif %}">
+        {{ content }}
+        {% include minutes-pager.html %}
+      </div>
+    </main>
+    {% include community.html %}
+    {% include footer.html %}
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{% comment %}
+  Sets jee_title: for the minutes of a call, the date in the file name; otherwise the page title.
+{% endcomment %}
+{% if page.path contains 'minutes/20' %}
+  {% assign jee_title = page.name | remove: '.md' | prepend: 'Platform call ' %}
+{% elsif page.title %}
+  {% assign jee_title = page.title %}
+{% else %}
+  {% assign jee_title = page.name | remove: '.md' | remove: '.html' %}
+{% endif %}

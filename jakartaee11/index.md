@@ -1,4 +1,7 @@
-# Jakarta EE 11 (work in progress)
+# Jakarta EE 11 (released)
+
+Jakarta EE 11 was approved by the Jakarta EE Specification Committee on June 17, 2025.
+The final specification is available on the [Jakarta EE specification page](https://jakarta.ee/specifications/platform/11/).
 
 - [Jakarta EE 11 Release Plan](#jakarta-ee-11-release-plan)
     - [Individual Component Release Plans](#individual-component-release-plans)
