@@ -30,7 +30,7 @@ For all milestone releases after M1:
 * specs that are slated to have release review initiated before that milestone will include their final versions in the milestone.
 * all other specs will include the latest version they have on hand. (Ed and Arjan commit to do the release work for this case, if necessary.)
 
-## Scope ([issue]())
+## Scope
 The goal of the Jakarta EE 11 release is to deliver a set of coordinated specifications across the spectrum of Jakarta EE technologies. 
 
 The Platform team sees Jakarta EE 11 as the collection of component Specifications.
@@ -38,7 +38,7 @@ Some of these component Specifications are introducing breaking changes to their
 Many other component Specifications are introducing updates which are binary compatible and, thus, will only require a Minor version update.
 Regardless of the scope of changes, all artifacts for the component and Platform Specifications will be affected -- Specifications, APIs, TCKs, and Compatible Implementations.
 
-## Java SE ([issue]())
+## Java SE
 
 Java SE 17 will become the minimum runtime supported by compatible implementations of Jakarta EE. One implication of this fact is the removal of the `SecurityManager` and all related Java SE APIs from the platform and component specifications.
 

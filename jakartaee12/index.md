@@ -6,7 +6,7 @@
 
 ## Jakarta EE 12 Release Plan
 
-The Draft [Jakarta EE 12 Release Plan](JakartaEE12ReleasePlan) is now available! 
+The [Jakarta EE 12 Release Plan](JakartaEE12ReleasePlan) is now available! 
 
 A [Jakarta EE 12 Release Plan FAQ](JakartaEE12ReleasePlanFAQ) has also been created to help clarify aspects of the Release Plan.
 
