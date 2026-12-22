@@ -23,6 +23,10 @@
 
 ## Scope ([issue]())
 
+**Jakarta EE 12: Robust by design, flexible by choice**
+
+Jakarta EE 12 strengthens the foundation enterprise Java teams rely on while giving them more freedom in how they build. Updates to Security, Authorization, Persistence, and Transactions harden the platform for demanding production workloads, and CDI 5.0 continues to consolidate its proven programming model. The new Jakarta Query 1.0 brings a unified query model to different persistence technologies, while the lightweight Core Profile keeps microservices and cloud-native deployments lean. From large-scale batch processing to real-time communication, Jakarta EE 12 is built to fit your architecture.
+
 ## Java SE ([issue]())
 
 Java SE 21 will become the minimum runtime supported by compatible implementations of Jakarta EE. 
