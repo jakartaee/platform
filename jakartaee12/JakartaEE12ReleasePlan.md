@@ -1,7 +1,5 @@
 # Jakarta EE 12 Release Plan
 
-### Preamble
-
 ## Timeline
 
 |                | Q1 2025      | Q2 2025       | Q1 2026    | Q2 2026    | Q3 2026    | Q4 2026                        | Q1 or Q2 2027      |
